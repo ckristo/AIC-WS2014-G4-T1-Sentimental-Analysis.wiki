@@ -1,6 +1,6 @@
 Welcome to the AIC-WS2014-G4-T1-Sentimental-Analysis wiki!
 
-#### Training data (ARFF files) -- Sentiment140 ####
+#### (processed) training data (ARFF files) -- Sentiment140 ####
 
 (see http://help.sentiment140.com/for-students/ for original data)
 
