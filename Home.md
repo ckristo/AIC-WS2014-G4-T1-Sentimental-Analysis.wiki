@@ -1,4 +1,10 @@
-Welcome to the AIC-WS2014-G4-T1-Sentimental-Analysis wiki!
+## How to start the REST webservice ##
+
+1. download and extract the following TAR file into the repo directory: [download](https://kindl.io/owncloud/public.php?service=files&t=d83e47f98c3b7ecca3b92f0f53354a1f) -- contains the folder structure and files needed by the classifier
+2. run `mvn compile exec:java -Dexec.mainClass="at.ac.tuwien.infosys.dsg.aic.ws2014.g4.t1.webservice.rest.JettyTwitterSentimentRestService"` to start the webservice
+3. use GUI (src/gui/index.html) to test the webservice
+
+## Classifier training -- files ##
 
 #### (Processed) training data (ARFF files) -- Sentiment140 ####
 
@@ -41,7 +47,7 @@ Welcome to the AIC-WS2014-G4-T1-Sentimental-Analysis wiki!
 * 500k entries (250k+,250k-)
   - TODO (took too long / too much resources)
 
-#### Evaluation results ####
+## Evaluation of classifier ##
 
 * 10k  entries (5k+, 5k-)
   - IBk: correct: 207 instances (41.5663%); incorrect: 291 instances (58.4337%)
@@ -62,4 +68,3 @@ Welcome to the AIC-WS2014-G4-T1-Sentimental-Analysis wiki!
   - IBk: correct: 242 instances (48.5944%); incorrect: 256 instances (51.4056%)
   - NaiveBayes: correct: 244 instances (48.996%); incorrect: 254 instances (51.004%)
   - SMO: correct: 262 instances (52.6104%); incorrect: 236 instances (47.3896%)
-
